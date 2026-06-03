@@ -1,0 +1,8 @@
+[project]
+name = "wuxing"
+version = "1.0.0"
+description = "五行查询命令行工具"
+requires-python = ">=3.8"
+
+[project.scripts]
+wuxing = "wuxing.cli:main"
